@@ -43,7 +43,11 @@ importers:
 
   packages/codegen: {}
 
-  packages/core: {}
+  packages/core:
+    dependencies:
+      '@devinbits/mock-lab-types':
+        specifier: workspace:*
+        version: link:../types
 
   packages/meta: {}
 

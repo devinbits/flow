@@ -10,6 +10,9 @@
     }
   },
   "sideEffects": false,
+  "dependencies": {
+    "@devinbits/mock-lab-types": "workspace:*"
+  },
   "scripts": {
     "build": "tsup",
     "test": "vitest run",
